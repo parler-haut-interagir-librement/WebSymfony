@@ -97,7 +97,7 @@ est écrite dans le SQL de la base de données sur laquelle elle s'exécute : el
 ## Pile technologique 🔗
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php)
-* [Symfony 8.2](https://symfony.com/8), dès sa version candidate, avec [Symfony Security](https://symfony.com/doc/current/security.html)
+* [Symfony 8.2](https://symfony.com/8), avec [Symfony Security](https://symfony.com/doc/current/security.html)
 * [Doctrine ORM 3 (DBAL 4)](https://www.doctrine-project.org), sur SQLite, PostgreSQL ou MySQL, avec les
   [extensions Doctrine](https://github.com/doctrine-extensions/DoctrineExtensions)
 * [Twig 3](https://twig.symfony.com) et les [formulaires Symfony](https://symfony.com/doc/current/forms.html)
