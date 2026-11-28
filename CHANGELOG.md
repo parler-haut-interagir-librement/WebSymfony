@@ -7,6 +7,20 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), which follows
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony).
 
+## Unreleased
+
+The next version is 8.2.0.
+
+### Changed
+
+- Symfony 8.2.0, its stable release, instead of its release candidate: the Symfony components required at `^8.2`, kept
+  on 8.2 by `extra.symfony.require`.
+
+### Removed
+
+- The `when@test` block of `config/packages/security.yaml` and its lowest work factors of the password hashers: from
+  Symfony 8.2, the test environment uses them by itself.
+
 ## [8.2.0-RC3] - 2026-11-26
 
 ### Added

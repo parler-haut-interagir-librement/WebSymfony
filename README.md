@@ -93,7 +93,7 @@ in the SQL of the database it runs on, so it needs no change.
 ## Stack 🔗
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php)
-* [Symfony 8.2](https://symfony.com/8), from its release candidate, with [Symfony Security](https://symfony.com/doc/current/security.html)
+* [Symfony 8.2](https://symfony.com/8), with [Symfony Security](https://symfony.com/doc/current/security.html)
 * [Doctrine ORM 3 (DBAL 4)](https://www.doctrine-project.org), on SQLite, PostgreSQL or MySQL, with the
   [Doctrine extensions](https://github.com/doctrine-extensions/DoctrineExtensions)
 * [Twig 3](https://twig.symfony.com) and [Symfony forms](https://symfony.com/doc/current/forms.html)
