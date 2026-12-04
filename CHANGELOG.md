@@ -27,6 +27,11 @@ The next release, 8.2.1.
 
 - `validate_xml_mapping` from `config/packages/doctrine.yaml`: the template maps no entity in XML.
 
+### Fixed
+
+- Rector: PHPStan is held at 2.3.x in `vendor-bin/rector`, because PHPStan 2.4.0 crashes Rector 2.9.2
+  (`array_values(null)` in `PhpDocNodeResolver`, on type aliases).
+
 ## [8.2.0] - 2026-11-29
 
 ### Changed
