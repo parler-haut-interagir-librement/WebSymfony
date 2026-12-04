@@ -7,6 +7,26 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), which follows
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony).
 
+## [Unreleased]
+
+The next release, 8.2.1.
+
+### Changed
+
+- The entities of `src/` are found by the container scan of Symfony 8.2: `auto_discover_entities: true` next to
+  `auto_mapping: true` in `config/packages/doctrine.yaml`, which no longer maps `App\Entity` by hand, and the bundles
+  keep mapping their own entities. An entity is mapped wherever it lives in `src/`. `src/Entity/` is no longer excluded
+  from the services in `config/services.yaml`, an exclusion that would hide the entities from the discovery; Symfony
+  leaves them out of the container by itself. The new `EntityDiscoveryTest` checks that no `App\` namespace is mapped
+  and that `User` is.
+- The `/stimulus` page is declared with the `template:` key of Symfony 8.2 in `config/routes.yaml`, instead of
+  `TemplateController` and its `template` default.
+- `twig/markdown-extra` is required at `^3.31.1`, the release that fixes GHSA-cxp7-29fv-2j25.
+
+### Removed
+
+- `validate_xml_mapping` from `config/packages/doctrine.yaml`: the template maps no entity in XML.
+
 ## [8.2.0] - 2026-11-29
 
 ### Changed

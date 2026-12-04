@@ -109,6 +109,7 @@ in the SQL of the database it runs on, so it needs no change.
 |---|---|
 | Sign-up, sign-in and sign-out, an account page | [src/Controller/Security](src/Controller/Security), [AccountAction](src/Controller/AccountAction.php) |
 | Users with hashed passwords and roles, `ROLE_ADMIN` above `ROLE_USER` | [User](src/Entity/User.php), [security.yaml](config/packages/security.yaml) |
+| Entities found wherever they live in `src/`, with no mapping to write, by `auto_discover_entities` | [doctrine.yaml](config/packages/doctrine.yaml) |
 | An administration for `ROLE_ADMIN`, with the list of users | [src/Controller/Admin](src/Controller/Admin) |
 | Security headers and a Content Security Policy with a nonce, by NelmioSecurityBundle | [nelmio_security.yaml](config/packages/nelmio_security.yaml) |
 | Cross-origin requests on `/api/` only, by NelmioCorsBundle | [nelmio_cors.yaml](config/packages/nelmio_cors.yaml) |
