@@ -113,6 +113,7 @@ est écrite dans le SQL de la base de données sur laquelle elle s'exécute : el
 |---|---|
 | Inscription, connexion et déconnexion, une page de compte | [src/Controller/Security](src/Controller/Security), [AccountAction](src/Controller/AccountAction.php) |
 | Des utilisateurs aux mots de passe hachés et aux rôles, `ROLE_ADMIN` au-dessus de `ROLE_USER` | [User](src/Entity/User.php), [security.yaml](config/packages/security.yaml) |
+| Des entités trouvées où qu'elles soient dans `src/`, sans mapping à écrire, par `auto_discover_entities` | [doctrine.yaml](config/packages/doctrine.yaml) |
 | Une administration pour `ROLE_ADMIN`, avec la liste des utilisateurs | [src/Controller/Admin](src/Controller/Admin) |
 | Des en-têtes de sécurité et une politique de sécurité du contenu avec un nonce, par NelmioSecurityBundle | [nelmio_security.yaml](config/packages/nelmio_security.yaml) |
 | Les requêtes d'autres origines sur `/api/` seulement, par NelmioCorsBundle | [nelmio_cors.yaml](config/packages/nelmio_cors.yaml) |

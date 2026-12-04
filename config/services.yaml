@@ -37,7 +37,6 @@ services:
         exclude:
             - '../src/Dto/'
             - '../src/DependencyInjection/'
-            - '../src/Entity/'
             - '../src/Enum/'
             - '../src/Kernel.php'
 
