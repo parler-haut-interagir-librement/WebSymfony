@@ -93,12 +93,14 @@ MySQL is the other database the template supports. In `compose.yaml`, replace th
 
 With the Symfony binary, set the same variable in `.env.local`, with the host of your server. The migration is written
 in the SQL of the database it runs on, so it needs no change.
+
 ## Requirements
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php) or later, with the extensions of `composer.json`, and
   [Castor](https://castor.jolicode.com)
 * The [Symfony binary](https://symfony.com/download), or [Docker](https://www.docker.com)
 * The [Xdebug](https://xdebug.org/) or [PCOV](https://github.com/krakjoe/pcov) extension for the code coverage report
+
 ## Stack 🔗
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php)
@@ -195,6 +197,7 @@ its reason.
 | `castor stan` | PHPStan at the maximum level, with type coverage at 100 %, a cognitive complexity limit and forbidden calls. |
 | `castor lint:rector` | Rector has nothing left to change. |
 | `castor lint:architecture` | Arkitect on the shape of the classes; Deptrac on the libraries `src/` may use, listed in `phil-dev.php`. |
+
 ## Notes 📒
 
 ### Symfony UX
@@ -242,6 +245,7 @@ security:
 * [A Good Naming Convention for Routes, Controllers and Templates?](https://jolicode.com/blog/a-good-naming-convention-for-routes-controllers-and-templates) (jolicode.com)
 * [Front-end application development, Symfony-style(s)](https://dunglas.dev/2024/04/front-end-application-development-symfony-styles/) (dunglas.dev)
 * [The Symfony Framework Best Practices](https://symfony.com/doc/current/best_practices.html) (symfony.com)
+
 ## Others “**Proclaim** Honestly, **Interact** Liberally” Skeletons 🩻
 
 * [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony) (`phil/microsymfony`): the micro

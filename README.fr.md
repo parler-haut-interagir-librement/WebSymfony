@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7cd012651978e24fc7b7c1c5706ab96a30f42bf7d8f7e23b45a080c82d087817 -->
+<!-- phil-dev source-sha256=9dd0bb9e04891a229bfbe6262f6456bba5a00f8ae19385b342573023fce555ff -->
 # WebSymfony 🕸️
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/websymfony.svg?style=flat-square)](https://packagist.org/packages/phil/websymfony)
@@ -96,6 +96,7 @@ MySQL est l'autre base de données que le gabarit prend en charge. Dans `compose
 
 Avec le binaire Symfony, définissez la même variable dans `.env.local`, avec l'hôte de votre serveur. La migration
 est écrite dans le SQL de la base de données sur laquelle elle s'exécute : elle n'a besoin d'aucun changement.
+
 ## Prérequis
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php) ou plus récent, avec les extensions de `composer.json`, et
@@ -103,6 +104,7 @@ est écrite dans le SQL de la base de données sur laquelle elle s'exécute : el
 * Le [binaire Symfony](https://symfony.com/download), ou [Docker](https://www.docker.com)
 * L'extension [Xdebug](https://xdebug.org/) ou [PCOV](https://github.com/krakjoe/pcov) pour le rapport de couverture
   de code
+
 ## Pile technologique 🔗
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php)
@@ -201,6 +203,7 @@ l'application, chaque exception avec sa raison.
 | `castor stan` | PHPStan au niveau maximal, avec une couverture des types de 100 %, une limite de complexité cognitive et des appels interdits. |
 | `castor lint:rector` | Rector n'a plus rien à changer. |
 | `castor lint:architecture` | Arkitect sur la forme des classes ; Deptrac sur les bibliothèques que `src/` peut utiliser, listées dans `phil-dev.php`. |
+
 ## Notes 📒
 
 ### Symfony UX
@@ -250,6 +253,7 @@ security:
 * [A Good Naming Convention for Routes, Controllers and Templates?](https://jolicode.com/blog/a-good-naming-convention-for-routes-controllers-and-templates) (jolicode.com)
 * [Front-end application development, Symfony-style(s)](https://dunglas.dev/2024/04/front-end-application-development-symfony-styles/) (dunglas.dev)
 * [The Symfony Framework Best Practices](https://symfony.com/doc/current/best_practices.html) (symfony.com)
+
 ## Les autres gabarits « **Parler** Haut, **Interagir** Librement » 🩻
 
 * [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony) (`phil/microsymfony`) : le gabarit
