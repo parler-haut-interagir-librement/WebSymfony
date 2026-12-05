@@ -11,6 +11,13 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 The next release, 8.2.1.
 
+### Added
+
+- `doc/extension-points.md` and its French mirror: what an application built from the template changes first, where
+  it lives, and what the rest of the template expects of it. The README gains a "Documentation" section that lists it,
+  its "Requirements", "Contributing" and "License" headings lose their emoji so that `phil-dev check-docs` finds them,
+  and its licence section names the holder, a Parler Haut Interagir Librement project.
+
 ### Changed
 
 - The entities of `src/` are found by the container scan of Symfony 8.2: `auto_discover_entities: true` next to
@@ -21,7 +28,6 @@ The next release, 8.2.1.
   and that `User` is.
 - The `/stimulus` page is declared with the `template:` key of Symfony 8.2 in `config/routes.yaml`, instead of
   `TemplateController` and its `template` default.
-- `twig/markdown-extra` is required at `^3.31.1`, the release that fixes GHSA-cxp7-29fv-2j25.
 
 ### Removed
 
@@ -34,6 +40,7 @@ The next release, 8.2.1.
 
 ### Security
 
+- `twig/markdown-extra` is required at `^3.31.1`, the release that fixes GHSA-cxp7-29fv-2j25.
 - The image of `docker/Dockerfile` is to be built again, with `docker compose build --pull`, so that its floating tag
   `dunglas/frankenphp:1-php8.5` takes FrankenPHP 1.14.1, a security release that embeds the Mercure hub 1.1.7.
   `FRANKENPHP_CONFIG` in `compose.yaml` declares the worker by its `file`, without a `match` rule, builds no `root` from

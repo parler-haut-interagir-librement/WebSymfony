@@ -21,9 +21,10 @@ kit, phil-ux and the PHIL bundles — start with [WebSkeleton](#others-proclaim-
 
 ## Table of Contents 📖
 
+* [Documentation](#documentation)
 * [Demo](#demo-)
 * [Quick-start](#quick-start-)
-* [Requirements](#requirements-)
+* [Requirements](#requirements)
 * [Stack](#stack-)
 * [What it adds to MicroSymfony](#what-it-adds-to-microsymfony-)
 * [Accounts and security](#accounts-and-security-)
@@ -33,11 +34,19 @@ kit, phil-ux and the PHIL bundles — start with [WebSkeleton](#others-proclaim-
 * [What it doesn't ship](#what-it-doesnt-ship-)
 * [References](#references-)
 * [Others “Proclaim Honestly, Interact Liberally” Skeletons](#others-proclaim-honestly-interact-liberally-skeletons-)
-* [Contributing](#contributing-)
+* [Contributing](#contributing)
 * [Security](#security-)
 * [Credits](#credits-)
-* [License](#license-)
+* [License](#license)
 * [Built with WebSymfony](#built-with-websymfony-)
+
+## Documentation
+
+| Document | What it covers |
+|---|---|
+| [Extension points](doc/extension-points.md) | What an application built from the template changes first: the accounts, the pages and the menu, the administration, the security headers, the tasks and the exceptions to the gates. |
+
+The tasks and the quality gates are described in `vendor/phil/dev-tools/doc/`, once the dependencies are installed.
 
 ## Demo 🌈
 
@@ -84,12 +93,14 @@ MySQL is the other database the template supports. In `compose.yaml`, replace th
 
 With the Symfony binary, set the same variable in `.env.local`, with the host of your server. The migration is written
 in the SQL of the database it runs on, so it needs no change.
-## Requirements ⚙
+
+## Requirements
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php) or later, with the extensions of `composer.json`, and
   [Castor](https://castor.jolicode.com)
 * The [Symfony binary](https://symfony.com/download), or [Docker](https://www.docker.com)
 * The [Xdebug](https://xdebug.org/) or [PCOV](https://github.com/krakjoe/pcov) extension for the code coverage report
+
 ## Stack 🔗
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php)
@@ -186,6 +197,7 @@ its reason.
 | `castor stan` | PHPStan at the maximum level, with type coverage at 100 %, a cognitive complexity limit and forbidden calls. |
 | `castor lint:rector` | Rector has nothing left to change. |
 | `castor lint:architecture` | Arkitect on the shape of the classes; Deptrac on the libraries `src/` may use, listed in `phil-dev.php`. |
+
 ## Notes 📒
 
 ### Symfony UX
@@ -233,6 +245,7 @@ security:
 * [A Good Naming Convention for Routes, Controllers and Templates?](https://jolicode.com/blog/a-good-naming-convention-for-routes-controllers-and-templates) (jolicode.com)
 * [Front-end application development, Symfony-style(s)](https://dunglas.dev/2024/04/front-end-application-development-symfony-styles/) (dunglas.dev)
 * [The Symfony Framework Best Practices](https://symfony.com/doc/current/best_practices.html) (symfony.com)
+
 ## Others “**Proclaim** Honestly, **Interact** Liberally” Skeletons 🩻
 
 * [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony) (`phil/microsymfony`): the micro
@@ -248,7 +261,7 @@ security:
 * [ApiSymfony](https://github.com/parler-haut-interagir-librement/ApiSymfony) (`phil/apisymfony`): an API with
   [API Platform](https://api-platform.com), Castor, the tests and quality gates.
 
-## Contributing 🤝
+## Contributing
 
 See [CONTRIBUTING](CONTRIBUTING.md) and the [Code of Conduct](CODE_OF_CONDUCT.md).
 
@@ -263,9 +276,11 @@ See [SECURITY](SECURITY.md).
   and [its contributors](https://github.com/strangebuzz/MicroSymfony/graphs/contributors)
 * [All the contributors of WebSymfony](https://github.com/parler-haut-interagir-librement/WebSymfony/graphs/contributors)
 
-## License ⚖️
+## License
 
-The MIT License, with the attribution to the original repository it asks for. See the [license file](LICENSE).
+The MIT License, with the attribution to the original repository it asks for: © Strangebuzz.com, and © Philippe
+Gamache, doing business as Le Gnome Archiviste; a Parler Haut Interagir Librement project. See the
+[license file](LICENSE).
 
 ## Built with WebSymfony 🛠️
 
