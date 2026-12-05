@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9d9207704943dd35679c2e74858588add41ca8cfe598ce61f5b536ff48d3405d -->
+<!-- phil-dev source-sha256=7cd012651978e24fc7b7c1c5706ab96a30f42bf7d8f7e23b45a080c82d087817 -->
 # WebSymfony 🕸️
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/websymfony.svg?style=flat-square)](https://packagist.org/packages/phil/websymfony)
@@ -23,9 +23,10 @@ PHIL UX, phil-ux et les bundles PHIL — commencent avec [WebSkeleton](#les-autr
 
 ## Table des matières 📖
 
+* [Documentation](#documentation)
 * [Démo](#démo-)
 * [Démarrage rapide](#démarrage-rapide-)
-* [Prérequis](#prérequis-)
+* [Prérequis](#prérequis)
 * [Pile technologique](#pile-technologique-)
 * [Ce qu'il ajoute à MicroSymfony](#ce-quil-ajoute-à-microsymfony-)
 * [Comptes et sécurité](#comptes-et-sécurité-)
@@ -35,11 +36,19 @@ PHIL UX, phil-ux et les bundles PHIL — commencent avec [WebSkeleton](#les-autr
 * [Ce qu'il ne livre pas](#ce-quil-ne-livre-pas-)
 * [Références](#références-)
 * [Les autres gabarits « Parler Haut, Interagir Librement »](#les-autres-gabarits--parler-haut-interagir-librement--)
-* [Contribuer](#contribuer-)
+* [Contribuer](#contribuer)
 * [Sécurité](#sécurité-)
 * [Crédits](#crédits-)
-* [Licence](#licence-)
+* [Licence](#licence)
 * [Bâti avec WebSymfony](#bâti-avec-websymfony-)
+
+## Documentation
+
+| Document | Ce qu'il couvre |
+|---|---|
+| [Points d'extension](doc/fr/extension-points.md) | Ce qu'une application bâtie sur le gabarit change d'abord : les comptes, les pages et le menu, l'administration, les en-têtes de sécurité, les tâches et les exceptions aux portes. |
+
+Les tâches et les portes de qualité sont décrites dans `vendor/phil/dev-tools/doc/`, une fois les dépendances installées.
 
 ## Démo 🌈
 
@@ -87,7 +96,7 @@ MySQL est l'autre base de données que le gabarit prend en charge. Dans `compose
 
 Avec le binaire Symfony, définissez la même variable dans `.env.local`, avec l'hôte de votre serveur. La migration
 est écrite dans le SQL de la base de données sur laquelle elle s'exécute : elle n'a besoin d'aucun changement.
-## Prérequis ⚙
+## Prérequis
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php) ou plus récent, avec les extensions de `composer.json`, et
   [Castor](https://castor.jolicode.com)
@@ -257,7 +266,7 @@ security:
 * [ApiSymfony](https://github.com/parler-haut-interagir-librement/ApiSymfony) (`phil/apisymfony`) : une API avec
   [API Platform](https://api-platform.com), Castor, les tests et les portes de qualité.
 
-## Contribuer 🤝
+## Contribuer
 
 Voyez [CONTRIBUTING](CONTRIBUTING.md) et le [code de conduite](CODE_OF_CONDUCT.md).
 
@@ -272,9 +281,11 @@ Voyez [SECURITY](SECURITY.md).
   et [ses contributeurs](https://github.com/strangebuzz/MicroSymfony/graphs/contributors)
 * [Tous les contributeurs de WebSymfony](https://github.com/parler-haut-interagir-librement/WebSymfony/graphs/contributors)
 
-## Licence ⚖️
+## Licence
 
-La licence MIT, avec l'attribution au dépôt d'origine qu'elle demande. Voyez le [fichier de licence](LICENSE).
+La licence MIT, avec l'attribution au dépôt d'origine qu'elle demande : © Strangebuzz.com, et © Philippe Gamache,
+faisant affaire sous le nom Le Gnome Archiviste ; a Parler Haut Interagir Librement project. Voyez le
+[fichier de licence](LICENSE).
 
 ## Bâti avec WebSymfony 🛠️
 
