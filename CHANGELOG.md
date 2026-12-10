@@ -9,7 +9,7 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 
 ## [Unreleased]
 
-The next release, 8.2.1.
+The next version is 8.2.1.
 
 ### Added
 
