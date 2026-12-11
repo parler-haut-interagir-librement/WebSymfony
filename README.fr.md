@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=64b37fa192eecb4e30a525aa646f26690854f32bf2a1b79ed569e0ccfc7e8f3e -->
+<!-- phil-dev source-sha256=7c944aebf3139843d593c5a2f552741dba2c5604cc91d9614323d3497a84aa60 -->
 # WebSymfony 🕸️
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/websymfony.svg?style=flat-square)](https://packagist.org/packages/phil/websymfony)
@@ -48,6 +48,7 @@ PHIL UX, phil-ux et les bundles PHIL — commencent avec [WebSkeleton](#les-autr
 |---|---|
 | [Points d'extension](doc/fr/extension-points.md) | Ce qu'une application bâtie sur le gabarit change d'abord : les comptes, les pages et le menu, l'administration, les en-têtes de sécurité, les tâches et les exceptions aux portes. |
 | [Messenger en production](doc/fr/messenger-production.md) | Une fois Messenger installé : ce dont Doctrine, Redis et RabbitMQ ont chacun besoin, un exemple de `messenger.yaml` pour chacun, et les gestionnaires qu'un message traité deux fois laisse justes. |
+| [Assets précompressés](doc/fr/precompressed-assets.md) | Les copies Brotli, Zstandard et gzip des assets compilés : le build, le Caddyfile, `castor assets:precompressed`, une vérification par `curl`, et les mandataires de confiance. |
 
 Les tâches et les portes de qualité sont décrites dans `vendor/phil/dev-tools/doc/`, une fois les dépendances installées.
 
@@ -171,14 +172,15 @@ Compose.
 | `castor fix` | Rector, PHP-CS-Fixer, Twig-CS-Fixer, Biome et composer-normalize. |
 | `castor ci` | L'intégration continue, en local : la couverture, tous les *linters*, puis `test:schema`. |
 | `castor hooks` | Les crochets git : les vérifications rapides sur les fichiers indexés avant chaque commit. |
+| `castor assets:precompressed` | Les assets compilés pour la prod, chaque fichier `.js` et `.css` vérifié pour ses copies `.br`, `.zst` et `.gz`. |
 
-Chaque tâche, sauf les serveurs, `go-prod`, `go-dev`, `purge`, `load-fixtures`, `test:schema`, `lint:doctrine` et
-`check-requirements`, vient de `phil/dev-tools` : `castor.php` importe
+Chaque tâche, sauf les serveurs, `go-prod`, `go-dev`, `purge`, `assets:precompressed`, `load-fixtures`, `test:schema`,
+`lint:doctrine` et `check-requirements`, vient de `phil/dev-tools` : `castor.php` importe
 `vendor/phil/dev-tools/resources/castor/tasks.php` et règle les suites, le seuil de couverture de 100 % et les chemins
 YAML dans sa constante `PHIL_CASTOR`, où `lint_also` ajoute `lint:doctrine` à `castor lint` et `ci_also` ajoute
 `test:schema` à `castor ci`. Une tâche propre à l'application s'ajoute à `castor.php` sous un nom bien à elle, et se
-nomme dans le réglage `test_also`, `lint_also`, `fix_also` ou `ci_also` pour s'exécuter avec les tâches d'ensemble ;
-les tâches et les réglages sont décrits dans `vendor/phil/dev-tools/doc/castor.md`.
+nomme dans le réglage `test_also`, `lint_also`, `fix_also` ou `ci_also` pour s'exécuter avec les tâches d'ensemble ; les
+tâches et les réglages sont décrits dans `vendor/phil/dev-tools/doc/castor.md`.
 
 La suite fonctionnelle contient [RouteSmokeTest](tests/Functional/Controller/RouteSmokeTest.php), issu de
 `Phil\DevTools\Testing\RouteSmokeTesting` : chaque route GET répond sous 500, une nouvelle route comprise dès qu'elle

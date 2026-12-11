@@ -46,6 +46,7 @@ kit, phil-ux and the PHIL bundles — start with [WebSkeleton](#others-proclaim-
 |---|---|
 | [Extension points](doc/extension-points.md) | What an application built from the template changes first: the accounts, the pages and the menu, the administration, the security headers, the tasks and the exceptions to the gates. |
 | [Messenger in production](doc/messenger-production.md) | Once Messenger is installed: what Doctrine, Redis and RabbitMQ each need, an example of `messenger.yaml` for each, and the handlers that a message handled twice leaves right. |
+| [Precompressed assets](doc/precompressed-assets.md) | The Brotli, Zstandard and gzip copies of the compiled assets: the build, the Caddyfile, `castor assets:precompressed`, a check with `curl`, and the proxies to trust. |
 
 The tasks and the quality gates are described in `vendor/phil/dev-tools/doc/`, once the dependencies are installed.
 
@@ -166,9 +167,10 @@ Everything MicroSymfony has stays: the examples, the five test suites, Castor, t
 | `castor fix` | Rector, PHP-CS-Fixer, Twig-CS-Fixer, Biome and composer-normalize. |
 | `castor ci` | The continuous integration, locally: coverage, every lint, then `test:schema`. |
 | `castor hooks` | The git hooks: the fast checks on the staged files before each commit. |
+| `castor assets:precompressed` | The assets compiled for prod, each `.js` and `.css` file checked for its `.br`, `.zst` and `.gz` copies. |
 
-Every task but the servers, `go-prod`, `go-dev`, `purge`, `load-fixtures`, `test:schema`, `lint:doctrine` and
-`check-requirements` comes from `phil/dev-tools`: `castor.php` imports
+Every task but the servers, `go-prod`, `go-dev`, `purge`, `assets:precompressed`, `load-fixtures`, `test:schema`,
+`lint:doctrine` and `check-requirements` comes from `phil/dev-tools`: `castor.php` imports
 `vendor/phil/dev-tools/resources/castor/tasks.php` and sets the suites, the coverage threshold of 100 % and the YAML
 paths in its `PHIL_CASTOR` constant, where `lint_also` adds `lint:doctrine` to `castor lint` and `ci_also` adds
 `test:schema` to `castor ci`. A task of the application's own is added to `castor.php` under a name of its own, and
