@@ -13,6 +13,13 @@ The next version is 8.2.1.
 
 ### Added
 
+- `doc/messenger-production.md` and its French mirror, listed in the README: once `symfony/messenger` and
+  `symfony/lock` are installed, what Doctrine, Redis and RabbitMQ each need in production — `redeliver_timeout` above
+  the longest handler, `--keepalive`, `--sleep=0.1` with the `NOTIFY` of PostgreSQL, a stable Redis consumer name drawn
+  from the supervisor, `prefetch_count` rather than `basic.get`, no `confirm_timeout` on Symfony 8.2.0 —, an example of
+  `messenger.yaml` for each, handlers that a message handled twice leaves right, a lock of `symfony/lock` where a
+  duplicate may run in parallel, and what `phil/newsletter-bundle`, `phil/notifications-bundle` and
+  `phil/import-wizard` already guard.
 - `doc/extension-points.md` and its French mirror: what an application built from the template changes first, where
   it lives, and what the rest of the template expects of it. The README gains a "Documentation" section that lists it,
   its "Requirements", "Contributing" and "License" headings lose their emoji so that `phil-dev check-docs` finds them,
