@@ -34,6 +34,9 @@ The next version is 8.2.1.
   it lives, and what the rest of the template expects of it. The README gains a "Documentation" section that lists it,
   its "Requirements", "Contributing" and "License" headings lose their emoji so that `phil-dev check-docs` finds them,
   and its licence section names the holder, a Parler Haut Interagir Librement project.
+- A `twig-next` job in the continuous integration, which never blocks: the tests on the beta of Twig 4, which
+  EasyAdmin 5.11 accepts, taken under an inline alias inside the template's Twig 3 range (`TWIG_NEXT`, followed by
+  hand).
 
 ### Changed
 
@@ -69,6 +72,9 @@ The next version is 8.2.1.
   `FRANKENPHP_CONFIG` in `compose.yaml` declares the worker by its `file`, without a `match` rule, builds no `root` from
   the request, and OPcache's JIT stays off: none of the three advisories of FrankenPHP (GHSA-2v8j-j26h-cpx5,
   GHSA-h69m-723r-5w86, GHSA-hg2f-3j3f-v3r3) reaches the template as it is shipped.
+- EasyAdmin 5.11 (`^5.11`, locked at 5.11.0), which escapes the formatted value of `ColorField` in its `title`
+  attribute and bounds the page number of an index; the advisories fixed in 5.10.1 and 5.10.2 (GHSA-c5xv-2j99-45jj,
+  GHSA-79rr-99xc-qph7, GHSA-h56q-w6ch-5948, GHSA-mfxg-4563-r7p4, GHSA-h72x-jh3r-wmqj) can no longer be installed.
 
 ## [8.2.0] - 2026-11-29
 

@@ -41,7 +41,7 @@
         "doctrine/migrations": "^3.10",
         "doctrine/orm": "^3.8",
         "doctrine/persistence": "^4.2",
-        "easycorp/easyadmin-bundle": "^5.10",
+        "easycorp/easyadmin-bundle": "^5.11",
         "gedmo/doctrine-extensions": "^3.22",
         "knplabs/knp-menu": "^3.8",
         "knplabs/knp-menu-bundle": "^3.8",
