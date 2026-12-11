@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=9dd0bb9e04891a229bfbe6262f6456bba5a00f8ae19385b342573023fce555ff -->
+<!-- phil-dev source-sha256=64b37fa192eecb4e30a525aa646f26690854f32bf2a1b79ed569e0ccfc7e8f3e -->
 # WebSymfony 🕸️
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/websymfony.svg?style=flat-square)](https://packagist.org/packages/phil/websymfony)
@@ -47,6 +47,7 @@ PHIL UX, phil-ux et les bundles PHIL — commencent avec [WebSkeleton](#les-autr
 | Document | Ce qu'il couvre |
 |---|---|
 | [Points d'extension](doc/fr/extension-points.md) | Ce qu'une application bâtie sur le gabarit change d'abord : les comptes, les pages et le menu, l'administration, les en-têtes de sécurité, les tâches et les exceptions aux portes. |
+| [Messenger en production](doc/fr/messenger-production.md) | Une fois Messenger installé : ce dont Doctrine, Redis et RabbitMQ ont chacun besoin, un exemple de `messenger.yaml` pour chacun, et les gestionnaires qu'un message traité deux fois laisse justes. |
 
 Les tâches et les portes de qualité sont décrites dans `vendor/phil/dev-tools/doc/`, une fois les dépendances installées.
 

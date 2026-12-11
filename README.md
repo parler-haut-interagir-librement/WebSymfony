@@ -45,6 +45,7 @@ kit, phil-ux and the PHIL bundles — start with [WebSkeleton](#others-proclaim-
 | Document | What it covers |
 |---|---|
 | [Extension points](doc/extension-points.md) | What an application built from the template changes first: the accounts, the pages and the menu, the administration, the security headers, the tasks and the exceptions to the gates. |
+| [Messenger in production](doc/messenger-production.md) | Once Messenger is installed: what Doctrine, Redis and RabbitMQ each need, an example of `messenger.yaml` for each, and the handlers that a message handled twice leaves right. |
 
 The tasks and the quality gates are described in `vendor/phil/dev-tools/doc/`, once the dependencies are installed.
 
