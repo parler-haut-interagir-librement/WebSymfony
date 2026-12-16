@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=bef468e9871a39e5c9b5c3e20a9eb48a2ecb6c05b772550e1ed4c8c2530aae46 -->
+<!-- phil-dev source-sha256=0ce7ba02762715592dcec01d607206ae7721aebaca391037795803fdd978404a -->
 # Points d'extension
 
 WebSymfony est un gabarit : une application part d'une copie et en possède chaque fichier. Cette page dit ce qu'une
@@ -37,3 +37,4 @@ application change d'abord, où cela se trouve, et ce que le reste du gabarit en
 |---|---|---|
 | Une tâche | [`castor.php`](../../castor.php) | Chaque tâche passe par Castor ; `composer.json` ne porte aucun script de tâche |
 | Une exception à une porte commune | [`phil-dev.php`](../../phil-dev.php) | Une bibliothèque employée par `src/` s'ajoute à `deptrac.allow` une fois requise par `composer.json` ; un paquet employé seulement par la configuration va dans `unused.ignore` |
+| Un fichier d'outillage du gabarit | `.github/workflows`, `docker`, `vendor-bin`, les configurations des portes | Gardé tel que le gabarit le livre ; `castor template:drift` signale chaque changement comme un écart, donc un changement voulu est noté (README, « Mise à niveau depuis le gabarit ») |
