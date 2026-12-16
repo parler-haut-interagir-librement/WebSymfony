@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=7c944aebf3139843d593c5a2f552741dba2c5604cc91d9614323d3497a84aa60 -->
+<!-- phil-dev source-sha256=262f583a462026bec6af78dd13a8fcbe6dfcf7b30f00d1e37e1e6d183372c7be -->
 # WebSymfony 🕸️
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/websymfony.svg?style=flat-square)](https://packagist.org/packages/phil/websymfony)
@@ -35,6 +35,7 @@ PHIL UX, phil-ux et les bundles PHIL — commencent avec [WebSkeleton](#les-autr
 * [Notes](#notes-)
 * [Ce qu'il ne livre pas](#ce-quil-ne-livre-pas-)
 * [Références](#références-)
+* [Mise à niveau depuis le gabarit](#mise-à-niveau-depuis-le-gabarit-)
 * [Les autres gabarits « Parler Haut, Interagir Librement »](#les-autres-gabarits--parler-haut-interagir-librement--)
 * [Contribuer](#contribuer)
 * [Sécurité](#sécurité-)
@@ -103,6 +104,8 @@ est écrite dans le SQL de la base de données sur laquelle elle s'exécute : el
 
 * [PHP 8.5](https://www.php.net/releases/8.5/en.php) ou plus récent, avec les extensions de `composer.json`, et
   [Castor](https://castor.jolicode.com)
+* [Composer 2.11](https://getcomposer.org/download/) ou plus récent : la branche LTS 2.2 ne reçoit plus de correctif
+  après le 2026-12-31
 * Le [binaire Symfony](https://symfony.com/download), ou [Docker](https://www.docker.com)
 * L'extension [Xdebug](https://xdebug.org/) ou [PCOV](https://github.com/krakjoe/pcov) pour le rapport de couverture
   de code
@@ -256,6 +259,24 @@ security:
 * [A Good Naming Convention for Routes, Controllers and Templates?](https://jolicode.com/blog/a-good-naming-convention-for-routes-controllers-and-templates) (jolicode.com)
 * [Front-end application development, Symfony-style(s)](https://dunglas.dev/2024/04/front-end-application-development-symfony-styles/) (dunglas.dev)
 * [The Symfony Framework Best Practices](https://symfony.com/doc/current/best_practices.html) (symfony.com)
+
+## Mise à niveau depuis le gabarit 🔄
+
+Un projet construit sur WebSymfony garde son propre code et reprend l'outillage de chaque nouvelle version du gabarit :
+
+1. Mettre Composer à jour avec `composer self-update` : le gabarit demande Composer 2.11 ou plus récent.
+2. Lire le [CHANGELOG](CHANGELOG.md) de WebSymfony depuis la version du projet, ses sections « Changed » et « Removed »
+   d'abord.
+3. Lancer `castor template:drift`. La tâche clone le gabarit et liste les fichiers d'outillage que le projet a changés
+   ou n'a pas (`.github/workflows`, `docker`, `vendor-bin` et les configurations des portes), puis les contraintes
+   Composer qui diffèrent de celles du gabarit. Lui donner une copie locale ou une autre URL Git, et une étiquette avec
+   `--ref`, pour comparer avec une version donnée plutôt que `main`. Un projet plus ancien que la tâche copie d'abord le
+   bloc « Drift from the template » à la fin de `castor.php`.
+4. Reprendre ce que le projet ne voulait pas changer, et noter ce qu'il change exprès.
+5. Lancer `composer update`, puis `castor ci`.
+
+`castor template:drift` échoue dès qu'elle trouve un écart : une tâche planifiée de l'intégration continue du projet qui
+la lance signale que le gabarit a avancé.
 
 ## Les autres gabarits « **Parler** Haut, **Interagir** Librement » 🩻
 
