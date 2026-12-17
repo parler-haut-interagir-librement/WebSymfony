@@ -1,4 +1,4 @@
-<!-- phil-dev source-sha256=262f583a462026bec6af78dd13a8fcbe6dfcf7b30f00d1e37e1e6d183372c7be -->
+<!-- phil-dev source-sha256=354885404d78705548fc447b86ea482959197d65348c4f08457a926f968c89e8 -->
 # WebSymfony 🕸️
 
 [![Latest Version](https://img.shields.io/packagist/v/phil/websymfony.svg?style=flat-square)](https://packagist.org/packages/phil/websymfony)
@@ -189,6 +189,24 @@ La suite fonctionnelle contient [RouteSmokeTest](tests/Functional/Controller/Rou
 `Phil\DevTools\Testing\RouteSmokeTesting` : chaque route GET répond sous 500, une nouvelle route comprise dès qu'elle
 existe. Une route dont les paramètres n'ont pas de valeur par défaut est laissée de côté, sauf si `smokeRouteParameters()`
 en donne.
+
+### Symfony AI Mate
+
+[Symfony AI Mate](https://symfony.com/doc/current/ai/components/mate.html) donne aux agents de code (Claude Code,
+Codex, Cursor…) ce que l'application mesure, sans la démarrer : les services du conteneur compilé, les profils du
+profiler et les journaux Monolog. `symfony/ai-mate` et ses extensions Symfony et Monolog sont des dépendances de
+développement, en bêta, jamais installées en production.
+
+`vendor/bin/mate tools:list` liste les outils des extensions activées, `tools:inspect <outil>` donne les paramètres
+de l'un d'eux et `tools:call <outil> --<paramètre>=<valeur>` le lance, comme `vendor/bin/mate tools:call
+symfony-profiler-list --limit=1` ; `vendor/bin/mate discover` prend en compte une extension ajoutée ou retirée depuis.
+
+`mate/extensions.php` liste les extensions et leurs skills, copiés dans `.agents/skills/` et liés depuis
+`.claude/skills/` ; `mate discover` le réécrit en ne gardant que ses clés `enabled` et `mode`, de même que le bloc géré
+d'`AGENTS.md`. Le plugin Composer `symfony/ai-mate-composer-plugin` refait cette découverte après chaque
+`composer install` ou `composer update`. Un outil propre au projet est une méthode publique marquée `#[MateTool]` dans
+`mate/src/` (espace de noms `Mate\`). Mate ne masque une valeur que par le nom de sa clé : un outil ne rend jamais de
+secret ni de donnée personnelle.
 
 ## Portes de qualité 🚦
 
