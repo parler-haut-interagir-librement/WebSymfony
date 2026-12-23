@@ -45,7 +45,7 @@
         "gedmo/doctrine-extensions": "^3.22",
         "knplabs/knp-menu": "^3.8",
         "knplabs/knp-menu-bundle": "^3.8",
-        "league/commonmark": "^2.10",
+        "league/commonmark": "^2.11.1",
         "nelmio/cors-bundle": "^2.6",
         "nelmio/security-bundle": "^3.9.1",
         "sentry/sentry-symfony": "^5.17",
@@ -85,7 +85,7 @@
         "symfony/yaml": "^8.2",
         "twig/extra-bundle": "^3.31",
         "twig/markdown-extra": "^3.31.1",
-        "twig/twig": "^3.31"
+        "twig/twig": "^3.32.1"
     },
     "require-dev": {
         "bamarni/composer-bin-plugin": "^1.9",
