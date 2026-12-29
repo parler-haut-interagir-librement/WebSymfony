@@ -7,6 +7,17 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), which follows
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony).
 
+## [Unreleased]
+
+The next version is 8.2.4.
+
+### Security
+
+- The floor of `league/commonmark` rises to 2.12, the version that fixes the denial of service of its Embed extension
+  (GHSA-5gh6-chcf-gvwv, medium), and `nette/utils` before 4.1.7 is refused (GHSA-hccp-p4jh-xqp3, low).
+- The development tools of `vendor-bin/twig` refuse `nette/php-generator` before 4.2.7 (GHSA-gf66-crvh-w4mc, high) and
+  `nette/utils` before 4.1.7.
+
 ## [8.2.3] - 2026-12-26
 
 ### Security

@@ -45,7 +45,7 @@
         "gedmo/doctrine-extensions": "^3.22",
         "knplabs/knp-menu": "^3.8",
         "knplabs/knp-menu-bundle": "^3.8",
-        "league/commonmark": "^2.11.1",
+        "league/commonmark": "^2.12",
         "nelmio/cors-bundle": "^2.6",
         "nelmio/security-bundle": "^3.9.1",
         "sentry/sentry-symfony": "^5.17",
@@ -121,6 +121,7 @@
         "symfony/polyfill-php85": "*"
     },
     "conflict": {
+        "nette/utils": "<4.1.7",
         "symfony/symfony": "*"
     },
     "minimum-stability": "beta",
