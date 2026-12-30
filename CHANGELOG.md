@@ -7,6 +7,15 @@ The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.1.0/),
 [MicroSymfony](https://github.com/parler-haut-interagir-librement/MicroSymfony), which follows
 [strangebuzz/MicroSymfony](https://github.com/strangebuzz/MicroSymfony).
 
+## [Unreleased]
+
+The next version is 8.2.5.
+
+### Removed
+
+- The home page no longer shows the badges of the README: the Content Security Policy of the template admits its own
+  images only, so the browser blocked them. The README keeps them on GitHub and Packagist.
+
 ## [8.2.4] - 2026-12-29
 
 ### Security

@@ -12,14 +12,19 @@ use Symfony\Component\Routing\Attribute\Route;
 use Symfony\Contracts\Cache\CacheInterface;
 use Symfony\Contracts\Cache\ItemInterface;
 
+use function Symfony\Component\String\u;
+
 /**
- * @see RouteSmokeTest
+ * @see HomeActionTest
  */
 // using the AsController attribute is not mandatory when extending the Symfony
 // AbstractController or when using the #Route attribute.
 #[Cache(maxage: 3600, public: true)]
 final class HomeAction extends AbstractController
 {
+    /** A line made of one image that is a link: [![alt](image)](target). */
+    private const string BADGE_LINE = '/^\[!\[[^\]]*\]\([^)]*\)\]\([^)]*\)\R/m';
+
     public function __construct(
         private readonly Filesystem $fs,
         private readonly CacheInterface $cache,
@@ -27,7 +32,7 @@ final class HomeAction extends AbstractController
     }
 
     /**
-     * Displays the README.md file.
+     * Displays the README.md file without its badges: the Content Security Policy blocks images of other sites.
      */
     #[Route(path: '/', name: self::class, methods: ['GET'])]
     public function __invoke(): Response
@@ -38,6 +43,6 @@ final class HomeAction extends AbstractController
             return $this->fs->readFile(__DIR__.'/../../README.md');
         });
 
-        return $this->render(self::class.'.html.twig', ['readme' => $readme]);
+        return $this->render(self::class.'.html.twig', ['readme' => u($readme)->replaceMatches(self::BADGE_LINE, '')->toString()]);
     }
 }
