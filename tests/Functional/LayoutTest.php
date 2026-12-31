@@ -73,4 +73,16 @@ final class LayoutTest extends WebTestCase
         self::assertSelectorTextContains('footer', 'Proclaim Honestly, Interact Liberally');
         self::assertSelectorExists('footer a[href="https://ph-il.ca"]');
     }
+
+    /**
+     * A white icon in an <img> was invisible with the light theme.
+     */
+    public function testTheGitHubIconTakesTheColourOfTheLink(): void
+    {
+        $client = self::createClient();
+        $client->request('GET', '/');
+
+        self::assertResponseIsSuccessful();
+        self::assertSelectorCount(2, 'a[aria-label] > svg[fill="currentColor"][aria-hidden="true"]');
+    }
 }
